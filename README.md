@@ -1,9 +1,3 @@
-# Starter Pack Series: Full-Stack Web Application
-
-A single-page React application backed by FastAPI, ready to deploy on Render or Vercel.
-
-[Create a new repository using this template](https://github.com/new?template_name=starter-pack-full-stack-web-app&template_owner=HackAtUCI)
-to get started.
 
 ## Introduction
 
